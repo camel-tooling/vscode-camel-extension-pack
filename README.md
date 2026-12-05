@@ -1,9 +1,10 @@
 <h1>
-!!! THIS EXTENSION PACK WILL BE DEPRECATED SOON !!!
+⚠️ THIS EXTENSION PACK IS DEPRECATED ⚠️
 <hr/>
-Please check out <a href="https://kaoto.io">Kaoto</a>.
- <br/><br/><br/>
 </h1>
+
+**Use [Kaoto](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-kaoto) 2.15 or later instead: it also includes the Camel Language Server features of Language Support for Apache Camel, which is deprecated too.** Read [Moving to Kaoto](#moving-to-kaoto) before you uninstall this pack.
+<br/><br/>
 
 <h1 align="center">
   <img width="125" height="125" src="https://raw.githubusercontent.com/camel-tooling/vscode-camel-extension-pack/main/icons/icon128.png">
@@ -22,9 +23,18 @@ Please check out <a href="https://kaoto.io">Kaoto</a>.
 This is the extension pack that brings common developer experience for <a href="http://camel.apache.org/">Apache Camel</a> in <a href="https://code.visualstudio.com/">Visual Studio Code</a>.
 </p><br/>
 
+### Moving to Kaoto
+
+[Kaoto](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-kaoto) is a visual integration designer for Apache Camel. From version 2.15 it also runs the [Camel Language Server](https://github.com/camel-tooling/camel-language-server) for Camel routes (`*.camel.yaml`, `*.camel.xml`), Kamelets (`*.kamelet.yaml`) and `application*.properties` files: completion, validation and documentation on hover. Kaoto is also on the [Open VSX Registry](https://open-vsx.org/extension/redhat/vscode-kaoto).
+
+1. Check that Kaoto 2.15 or later is installed. This pack installs Kaoto, so you have it unless you removed it.
+2. Disable or uninstall [Language Support for Apache Camel](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-apache-camel). With Kaoto 2.15 also enabled, completion items, hovers and problems show up twice in Camel files. Its [Moving to Kaoto](https://github.com/camel-tooling/camel-lsp-client-vscode#moving-to-kaoto) section lists what Kaoto does not cover, such as Java DSL routes.
+
+**Uninstalling this pack also uninstalls every extension listed below, Kaoto included, and the extensions of the packs among them, such as the Extension Pack for Java. This includes the ones you installed on your own.** To keep them, leave this pack installed. If you uninstall it, install the extensions you use again afterwards.
+
 ### Extension Pack
 
-- 📦 [Language Support for Apache Camel](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-apache-camel)
+- 📦 [Language Support for Apache Camel](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-apache-camel) (deprecated: use Kaoto 2.15 or later)
 - 📦 [Debug Adapter for Apache Camel](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-debug-adapter-apache-camel)
 - 📦 [Kaoto](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-kaoto)
 - 📦 [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
@@ -44,7 +54,7 @@ This is the extension pack that brings common developer experience for <a href="
   <a href="https://camel-tooling.github.io/camel-lsp-client-vscode/">Documentation</a>
 </p>
 
-This is the extension that adds language support for Apache Camel for XML, Java and Yaml DSL code.
+This is the extension that adds language support for Apache Camel for XML, Java and Yaml DSL code. It is deprecated: Kaoto 2.15 and later include its Camel Language Server features.
 
 #### Debug Adapter for Apache Camel
 
