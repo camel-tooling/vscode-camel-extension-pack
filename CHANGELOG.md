@@ -2,6 +2,8 @@
 
 ## 0.0.20
 
+* Deprecate the extension pack in favor of [Kaoto](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-kaoto), which includes the Camel Language Server features of Language Support for Apache Camel from version 2.15
+
 ## 0.0.19
 
 * Remove VS Code Tooling for Apache Camel K:
